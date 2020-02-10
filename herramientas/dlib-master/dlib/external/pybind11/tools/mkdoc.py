@@ -5,6 +5,7 @@
 #  Extract documentation from C++ header files to use it in Python bindings
 #
 
+import utils.session
 import os
 import sys
 import platform
